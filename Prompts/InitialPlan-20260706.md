@@ -72,8 +72,7 @@ The todo app is currently a fresh Tauri/Vite React starter:
 - `src-tauri/src/lib.rs` and `src-tauri/src/main.rs` contain the starter Rust command setup.
 - `src-tauri/capabilities/default.json` currently grants `core:default` and `opener:default`.
 - No todo domain model, storage commands, board UI, or print UI exists yet.
-
-The project directory does not appear to be an independent git repository at the time of inspection.
+- The project directory is now an independent git repository.
 
 ## Visual Direction
 
